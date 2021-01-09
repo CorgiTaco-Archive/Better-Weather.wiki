@@ -9,7 +9,7 @@ There are currently 4 common elements and 8 client side only elements available 
 
 # So, how does it work and how can I make one?
 The structure of the overrides is very flexible, you can filter for specific biomes using a biome's category, name, or even forge's biome dictionary! 
-Task 1: Let's make Swamp biomes in mid spring greener, more humid, and warmer than other biomes. 
+Task 1: Let's make Swamp biomes in mid spring a bright lime green, more humid, and warmer than other biomes. 
 Task 2: Biomes in Forge's `DRY` Biome Dictionary Tag dryer, yellower, and slow down the rate at which crops grow, but increase the speed at which sugarcane grows in biomes within this tag.
 
 ### 1. Making the file
@@ -33,4 +33,24 @@ Now specify that we'll be using the biome category filter and specifying swamp a
   }
 }
 ```
-
+Now add "client" with another pair of open brackets
+```
+{
+  "category/SWAMP": {
+    "client": {
+      
+    }
+  }
+}
+```
+Now add the "targetFoliageHexColor" & "targetGrassHexColor" string properties in the "client" property brackets and assign the specified hex value: "00FF00".
+```
+{
+  "category/SWAMP": {
+    "client": {
+      "targetFoliageHexColor": "00FF00",
+      "targetGrassHexColor": "00FF00"
+    }
+  }
+}
+```
