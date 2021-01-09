@@ -6,10 +6,10 @@
 
 ### `"forge/DICTIONARYTYPE"`
 - Allowed values: https://github.com/MinecraftForge/MinecraftForge/blob/1.16.x/src/main/java/net/minecraftforge/common/BiomeDictionary.java & custom ones
-- Example: `"forge/DRY"`
+- Example: `"forge/DRY": {`
 
 ### `"biome/<biomeid>"`
-- Example: `"biome/minecraft:desert"`
+- Example: `"biome/minecraft:desert": {`
 
 
 
