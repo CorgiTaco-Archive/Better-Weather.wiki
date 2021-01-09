@@ -1,4 +1,4 @@
-# Task: Let's make Swamp biomes in mid spring a bright lime green, more humid, and warmer than other biomes. 
+# Task: Make Swamp biomes in mid spring a bright lime green, more humid, and warmer than other biomes. 
 
 ### Making the file
 In order to get started create a file named `SPRING_MID-overrides.json` and put it in the `betterweather/overrides` folder.
