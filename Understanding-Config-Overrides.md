@@ -9,7 +9,7 @@ There are currently 4 common elements and 8 client side only elements available 
 
 # So, how does it work and how can I make one?
 The structure of the overrides is very flexible, you can filter for specific biomes using a biome's category, name, or even forge's biome dictionary! 
-Task 1: Let's make Swamp biomes in mid spring a bright lime green, more humid, and warmer than other biomes. 
+[Task: Make Swamp biomes in mid spring a bright lime green, more humid, and warmer than other biomes.](https://github.com/CorgiTaco/Better-Weather/wiki/Example-1)
 Task 2: Biomes in Forge's `DRY` Biome Dictionary Tag dryer, yellower, and slow down the rate at which crops grow, but increase the speed at which sugarcane grows in biomes within this tag.
 
 ### 1. Making the file
