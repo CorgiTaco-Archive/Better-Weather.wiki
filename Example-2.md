@@ -1,0 +1,1 @@
+# Task: Biomes in Forge's `DRY` Biome Dictionary Tag dryer, yellower, and slow down the rate at which crops grow, but increase the speed at which sugarcane grows in biomes within this tag.
