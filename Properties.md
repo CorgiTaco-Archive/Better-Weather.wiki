@@ -23,4 +23,3 @@
 - Return type double/decimal.
 - Example: `"humidityModifier" 0.4`
 
-
