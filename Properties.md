@@ -1,8 +1,8 @@
 ## Filterable keys 
 
 ### `"category/CATEGORYNAME"`
--Allowed category names: NONE, TAIGA, EXTREME_HILLS, JUNGLE, MESA, PLAINS, SAVANNA, ICY, THEEND, BEACH, FOREST, OCEAN, DESERT, RIVER, SWAMP, MUSHROOM. NETHER
--Example: `"category/SWAMP": {`
+- Allowed category names: NONE, TAIGA, EXTREME_HILLS, JUNGLE, MESA, PLAINS, SAVANNA, ICY, THEEND, BEACH, FOREST, OCEAN, DESERT, RIVER, SWAMP, MUSHROOM. NETHER
+- Example: `"category/SWAMP": {`
 
 
 ## Common
