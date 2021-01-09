@@ -25,9 +25,9 @@ Begin with adding a bracket pair:
 
 Now specify that we'll be using the biome category filter and specifying swamp as our desired category and another pair of brackets.
 
-`{
-  "category/SWAMP": {
+``{`
+  `"category/SWAMP": {`
 
 
-  }
-}`
+  `}`
+`}``
