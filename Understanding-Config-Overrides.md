@@ -54,3 +54,22 @@ Now add the "targetFoliageHexColor" & "targetGrassHexColor" string properties in
   }
 }
 ```
+Now I'd suggest reloading your client side configs by using `F4+R` to apply changes.
+
+Next we'll do the common values, in this case humidity & temp modification. Outside the "client" brackets, add a comma and add the following two double properties "tempModifier" & "humidityModifier" and assign 0.4 as the value for these. 
+```
+{
+  "category/SWAMP": {
+    "client": {
+      "targetFoliageHexColor": "00FF00",
+      "targetGrassHexColor": "00FF00"
+    },
+    "tempModifier": 0.4,
+    "humidityModifier": 0.4
+  }
+}
+```
+Now run the command `/betterweather reload` to apply the biome temp & humidity changes.
+
+That is task 1 complete, on to task 2!
+
