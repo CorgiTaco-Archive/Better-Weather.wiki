@@ -17,11 +17,11 @@ In order to get started create a file named `SPRING_MID-overrides.json` and put 
 
 ### Task 1
 Begin with adding a bracket pair:
-`{
+```{
 
   
   
-}`
+}```
 
 Now specify that we'll be using the biome category filter and specifying swamp as our desired category and another pair of brackets.
 
