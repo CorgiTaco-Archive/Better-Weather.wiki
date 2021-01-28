@@ -25,7 +25,9 @@
 
 ### `"cropOverrides"`
 -Return type: String Double map
--Example: `"cropOverrides": {
+-Example: ```
+"cropOverrides": {
    "minecraft:carrots": 4.0,
    "minecraft:potato": 1.5
-   }`
+   }
+```
