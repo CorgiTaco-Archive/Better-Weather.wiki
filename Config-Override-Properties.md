@@ -17,9 +17,15 @@
 
 ### `"tempModifier"`
 - Return type double/decimal.
-- Example: `"tempModifier" 0.5`
+- Example: `"tempModifier": 0.5`
 
 ### `"humidityModifier"` 
-- Return type double/decimal.
-- Example: `"humidityModifier" 0.4`
+- Return type: double/decimal.
+- Example: `"humidityModifier": 0.4`
 
+### `"cropOverrides"`
+-Return type: String Double map
+-Example: `"cropOverrides": {
+   "minecraft:carrots": 4.0,
+   "minecraft:potato": 1.5
+   }`
